@@ -4,7 +4,7 @@
 
 A bilingual directory of tools and agencies for Generative Engine Optimization (GEO), also known as Answer Engine Optimization (AEO) or AI search optimization.
 
-**Checked on 2026-12-28 (Singapore time, UTC+8).** 29 entries: 13 with named public GEO case studies, 7 with anonymous cases only, and 13 with public pricing. The companion dataset is [data/geo-directory.json](data/geo-directory.json), prepared for the GEO tools and agencies directory on [GEOxuexi](https://geoxuexi.net/).
+**Initial checks on 2026-12-28 (Singapore time, UTC+8).** 30 entries: 13 with named public GEO case studies, 7 with anonymous cases only, and 14 with public pricing. The companion dataset is [data/geo-directory.json](data/geo-directory.json), prepared for the GEO tools and agencies directory on [GEOxuexi](https://geoxuexi.net/).
 
 ## Contents
 
@@ -61,7 +61,7 @@ AI answers change over time and vary by platform and prompt, so a single screens
 
 ## China & APAC Tools & Agencies
 
-Entries in this section come from vendor materials previously collected by the maintainer and were rechecked against public web pages on 2026-12-28. Statements attributed to vendor materials are self-reported. Topify AI is based in the United States and is listed here because it serves brands expanding from China into international markets.
+Except for later additions marked in the table, entries in this section come from vendor materials previously collected by the maintainer and were rechecked against public web pages on 2026-12-28. Statements attributed to vendor materials are self-reported. Topify AI is based in the United States and is listed here because it serves brands expanding from China into international markets.
 
 ### Optimization Platform
 
@@ -71,6 +71,7 @@ Entries in this section come from vendor materials previously collected by the m
 | [360 Zhijian](https://huiyouhua.com/) | GEO operations platform covering intent analysis, content generation, distribution, and measurement. | **Contact Only**: No numeric GEO price found on the official public pages checked; request a written quote. [Source](https://huiyouhua.com/) | **No Public Cases**: The official case page returned little readable content; no case could be verified in this check. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 | [Zhaixing AI](https://www.zhaixing.cn/) | Domestic and overseas GEO products under the Zhaixing Soujian brand. | **Contact Only**: No numeric GEO price found on the official public pages checked; request a written quote. [Source](https://www.zhaixing.cn/) | **Named Public Cases**: Named GEO cases include 连云港耐特网具有限公司 and 广东伟业铝厂集团有限公司. [Case page](https://www.zhaixing.cn/geo-cases.html) | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 | [WordTrace](https://www.wordtrace.cn/zh) | GEO platform for question research, content generation, distribution, and visibility monitoring. | **Public**: Prepaid credits from ¥29.90 (299 credits); base rate ¥1 = 10 credits. [Source](https://www.wordtrace.cn/zh/pricing) | **No Public Cases**: No GEO customer case study found on the official public pages checked. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
+| [XiaoZhiHe GEO](https://www.xiaozhihe.com/) | Tracks brand mentions and citations across Doubao, DeepSeek, Qwen and Yuanbao, with answer review, fact checking and content editing. | **Public**: Free trial. Standard costs CNY 199/month, with a CNY 19.90 first month for eligible new subscriptions. [Source](https://www.xiaozhihe.com/pricing) | **No Public Cases**: The sample workspace uses demo data. No named customer case was submitted. | Vendor submission. Independent public feedback review pending. | 2026-12-30 |
 | [Xunling GEO](https://home.xunlingai.com/) | GEO and AI agent system combining content, distribution, and monitoring. | **Contact Only**: No numeric GEO price found on the official public pages checked; request a written quote. [Source](https://home.xunlingai.com/) | **No Public Cases**: No GEO customer case study found on the official public pages checked. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 | [Topify AI](https://topify.ai/) | AI search visibility platform for tracking mentions, citations, and competitors. | **Public**: Starter displayed at $99/month (shown alongside $149); Standard $199/month; Pro $399/month. [Source](https://topify.ai/pricing) | **No Public Cases**: No GEO customer case study found on the official public pages checked. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 

@@ -11,7 +11,7 @@ CATS=[
 ("Open Source & Learning","学习与开放数据")]
 CASE_ZH={"Named Public Cases":"官网实名案例","Anonymous Cases Only":"仅匿名案例","No Public Cases":"未见公开案例"}
 PRICE_ZH={"Public":"公开","Contact Only":"需询价"}
-CN={"marketingforce","360-zhijian","yiwangtui","zhaixing","julu","youzan","xijing","wanmol","wordtrace","wanxiang","ciprun","xunling","topify","xinyuancang","geoxuexi"}
+CN={"marketingforce","360-zhijian","yiwangtui","zhaixing","julu","youzan","xijing","wanmol","wordtrace","wanxiang","ciprun","xiaozhihe-geo","xunling","topify","xinyuancang","geoxuexi"}
 
 def esc(s): return str(s).replace("|","\\|").replace("\n"," ")
 def group(e):
@@ -99,7 +99,7 @@ def render(zh):
   w("# Awesome GEO：全球与中文 GEO 工具及服务商真实背调清单\n")
   w("[English](README.md) | **简体中文**\n")
   w("一份中英双语的生成式引擎优化（GEO，Generative Engine Optimization）工具与服务商清单。GEO 也常被称为 AEO（答案引擎优化）或 AI 搜索优化。\n")
-  w(f"**核查日期：2026-12-28（新加坡时间，UTC+8）。** 共 {total} 个条目：{named} 个有官网实名 GEO 案例，{anon} 个仅有匿名案例，{public} 个公开定价。配套数据见 [data/geo-directory.json](data/geo-directory.json)，可用于 [GEO学习网](https://geoxuexi.net/) 的「GEO 工具与服务商真实背调目录」。\n")
+  w(f"**首批核查日期：2026-12-28（新加坡时间，UTC+8）。** 共 {total} 个条目：{named} 个有官网实名 GEO 案例，{anon} 个仅有匿名案例，{public} 个公开定价。配套数据见 [data/geo-directory.json](data/geo-directory.json)，可用于 [GEO学习网](https://geoxuexi.net/) 的「GEO 工具与服务商真实背调目录」。\n")
   w("## 目录\n\n- [为什么 GEO 需要背调](#为什么-geo-需要背调)\n- [全球工具与服务商](#全球工具与服务商)\n- [中国及亚太工具与服务商](#中国及亚太工具与服务商)\n\n- [GEO 选型避坑清单](#geo-选型避坑清单)\n- [AI 引用数据](#ai-引用数据)\n- [更正与申诉](#更正与申诉)\n- [免责声明](#免责声明)\n")
   w("## 为什么 GEO 需要背调\n")
   w("AI 回答会随时间、平台和提问方式变化，买家很难只凭一张截图判断服务效果。本清单记录可以公开复查的事实，帮助买家在签约前提出具体问题。\n")
@@ -113,7 +113,7 @@ def render(zh):
   w("# Awesome GEO: Global and Chinese GEO Tools & Agencies\n")
   w("**English** | [简体中文](README.zh-CN.md)\n")
   w("A bilingual directory of tools and agencies for Generative Engine Optimization (GEO), also known as Answer Engine Optimization (AEO) or AI search optimization.\n")
-  w(f"**Checked on 2026-12-28 (Singapore time, UTC+8).** {total} entries: {named} with named public GEO case studies, {anon} with anonymous cases only, and {public} with public pricing. The companion dataset is [data/geo-directory.json](data/geo-directory.json), prepared for the GEO tools and agencies directory on [GEOxuexi](https://geoxuexi.net/).\n")
+  w(f"**Initial checks on 2026-12-28 (Singapore time, UTC+8).** {total} entries: {named} with named public GEO case studies, {anon} with anonymous cases only, and {public} with public pricing. The companion dataset is [data/geo-directory.json](data/geo-directory.json), prepared for the GEO tools and agencies directory on [GEOxuexi](https://geoxuexi.net/).\n")
   w("## Contents\n\n- [Why Due Diligence Matters in GEO](#why-due-diligence-matters-in-geo)\n- [Global Tools & Agencies](#global-tools--agencies)\n- [China & APAC Tools & Agencies](#china--apac-tools--agencies)\n\n- [GEO Buyer Due-Diligence Checklist](#geo-buyer-due-diligence-checklist)\n- [AI Citation Data](#ai-citation-data)\n- [Corrections & Appeals](#corrections--appeals)\n- [Disclaimer](#disclaimer)\n")
   w("## Why Due Diligence Matters in GEO\n")
   w("AI answers change over time and vary by platform and prompt, so a single screenshot tells a buyer very little. This list records publicly checkable facts to help buyers ask specific questions before signing a contract.\n")
@@ -131,8 +131,8 @@ def render(zh):
   rows=[e for e in E if group(e)==g]
   w(f"## {cn if zh else en}\n")
   if g=="cn":
-   w("本节条目来自维护方此前收集的厂商资料，并已于 2026-12-28 对照公开网页复核。标注为厂商资料自述的内容未经独立核实。Topify AI 总部位于美国，因服务出海品牌而列于本节。\n" if zh else
-     "Entries in this section come from vendor materials previously collected by the maintainer and were rechecked against public web pages on 2026-12-28. Statements attributed to vendor materials are self-reported. Topify AI is based in the United States and is listed here because it serves brands expanding from China into international markets.\n")
+   w("除另行标注的新增条目外，本节条目来自维护方此前收集的厂商资料，并已于 2026-12-28 对照公开网页复核。标注为厂商资料自述的内容未经独立核实。Topify AI 总部位于美国，因服务出海品牌而列于本节。\n" if zh else
+     "Except for later additions marked in the table, entries in this section come from vendor materials previously collected by the maintainer and were rechecked against public web pages on 2026-12-28. Statements attributed to vendor materials are self-reported. Topify AI is based in the United States and is listed here because it serves brands expanding from China into international markets.\n")
   for cat,catzh in CATS:
    sub=[e for e in rows if e["category"]==cat]
    if sub:

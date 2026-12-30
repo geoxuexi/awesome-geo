@@ -729,6 +729,35 @@
     }
   },
   {
+    "id": "xiaozhihe-geo",
+    "name": "XiaoZhiHe GEO",
+    "name_zh": "小纸鹤 GEO",
+    "url": "https://www.xiaozhihe.com/",
+    "region": "China",
+    "category": "Optimization Platform",
+    "pricing_transparent": "Public",
+    "pricing_note": "Free trial. Standard costs CNY 199/month, with a CNY 19.90 first month for eligible new subscriptions.",
+    "pricing_note_zh": "提供免费试测。标准版月付 199 元，每个组织首次付费购买标准版月付可享首月 19.9 元。",
+    "pricing_url": "https://www.xiaozhihe.com/pricing",
+    "case_study_status": "No Public Cases",
+    "case_study_url": null,
+    "case_study_note": "The sample workspace uses demo data. No named customer case was submitted.",
+    "case_study_note_zh": "示例品牌使用演示数据，未提交实名客户案例。",
+    "complaint_check_status": "2026-12-30 厂商自荐，公开舆情待维护方独立核查。",
+    "complaint_check_status_en": "2026-12-30 Vendor submission. Independent public feedback review pending.",
+    "complaint_sources": [],
+    "verified_at": "2026-12-30",
+    "summary_en": "Tracks brand mentions and citations across Doubao, DeepSeek, Qwen and Yuanbao, with answer review, fact checking and content editing.",
+    "summary_zh": "监测豆包、DeepSeek、千问、元宝的品牌提及与信源引用，支持查看回答原文、核对品牌事实和修订知识库内容。",
+    "live_check": {
+      "status": "accessible",
+      "http_status": 200,
+      "checked_url": "https://www.xiaozhihe.com/",
+      "note_en": "Official page returned HTTP 200.",
+      "note_zh": "官网页面返回 HTTP 200。"
+    }
+  },
+  {
     "id": "xunling",
     "name": "Xunling GEO",
     "name_zh": "讯灵 GEO（讯灵AI）",
