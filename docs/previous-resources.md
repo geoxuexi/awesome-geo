@@ -54,7 +54,7 @@
 - [How to Optimize for Google AI Overviews 2026](https://becomingseo.com/insights/aeo-geo/optimize-for-google-ai-overviews/) - Comprehensive guide to optimizing for Google AI Overviews.
 - [Why AI Assistants Pass Over HVAC Contractors](https://pickedbyagents.com/reports/why-ai-passes-hvac-contractors) - Data study of the reasons AI assistants gave for passing over local HVAC companies, with an [open dataset](https://github.com/gregm711/ai-assistant-hvac-picks) of picks and reasons in 2,383 cities.
 - [geo-course](https://github.com/geoxuexi/geo-course) - Free seven-day introductory GEO course in Chinese, with daily checklists and templates.
-- [GEO Glossary (GEO学习网)](https://geoxuexi.net/glossary/) - Chinese glossary of GEO terminology with short definitions and sources.
+- [GEO Glossary (GEO学习网)](https://geoxuexi.cn/glossary/) - Chinese glossary of GEO terminology with short definitions and sources.
 
 ### Video Tutorials
 - [Forget SEO Hacks — GEO Is About Credibility, Clarity, and Control](https://www.youtube.com/watch?v=-PFBgavuFrs) - In-depth GEO strategy focusing on building AI visibility through authority.
@@ -485,7 +485,7 @@ AI mentions are brand references in AI-generated responses. LLMs include brand m
 
 Key findings: Reddit, YouTube, and Facebook appear in **68%+** of AI Mode results. Quora is the most commonly cited website in Google AI Overviews. **50%** of ChatGPT links point to business/service websites. Strong domain-level Google rankings correlate strongly with AI citation frequency. LLMs often cite different pages from the same trusted domains. Commercial/transactional queries trigger responses **~2x longer** than informational ones.
 
-- [Weekly AI Citation Data (GEO学习网)](https://geoxuexi.net/data/) - Public weekly data on the websites cited by Chinese AI search engines.
+- [Weekly AI Citation Data (GEO学习网)](https://geoxuexi.cn/data/) - Public weekly data on the websites cited by Chinese AI search engines.
 
 ### AI Referral Traffic by Platform
 

@@ -848,13 +848,13 @@
     "id": "geoxuexi",
     "name": "GEOxuexi",
     "name_zh": "GEO学习网",
-    "url": "https://geoxuexi.net/",
+    "url": "https://geoxuexi.cn/",
     "region": "China",
     "category": "Open Source & Learning",
     "pricing_transparent": "Public",
     "pricing_note": "7-day starter course and weekly AI citation rankings are free; intermediate course listed at a ¥99 presale price.",
     "pricing_note_zh": "7 天入门课程和每周 AI 引用榜免费；中级课程标示预售价 ¥99。",
-    "pricing_url": "https://geoxuexi.net/courses/",
+    "pricing_url": "https://geoxuexi.cn/courses/",
     "case_study_status": "No Public Cases",
     "case_study_url": null,
     "case_study_note": "No customer case study found. The site publishes measurements of its own visibility, which are not counted as a customer case.",
@@ -868,7 +868,7 @@
     "live_check": {
       "status": "accessible",
       "http_status": 200,
-      "checked_url": "https://geoxuexi.net/",
+      "checked_url": "https://geoxuexi.cn/",
       "note_en": "Official page returned HTTP 200.",
       "note_zh": "官网页面返回 HTTP 200。"
     }

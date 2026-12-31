@@ -44,7 +44,7 @@ We record whether a case is publicly documented; we do not treat vendor-reported
 2. Identify the entry by its **id** in [data/geo-directory.json](data/geo-directory.json), quote the current text, and provide the proposed replacement.
 3. Include public evidence, such as an updated official page, a customer confirmation, or documentation showing that a complaint was resolved, removed, or attributed to a different company.
 4. State your relationship to the vendor. Maintainers may ask for confirmation through a public channel on the vendor's official website.
-5. If the evidence contains confidential or personal information, do not post it publicly. Open an Issue without the sensitive details and ask for a private contact method, or use the public correction contact listed on [GEOxuexi](https://geoxuexi.net/about/).
+5. If the evidence contains confidential or personal information, do not post it publicly. Open an Issue without the sensitive details and ask for a private contact method, or use the public correction contact listed on [GEOxuexi](https://geoxuexi.cn/about/).
 6. Maintainers review the evidence and either accept the change, request more information, or explain why the existing record remains. Vendors may request that a brief, neutral response be added with a link.
 7. Resolved complaints may remain as dated historical records, with the resolution noted, or be updated when the evidence warrants it. Payment or sponsorship does not affect the outcome.
 

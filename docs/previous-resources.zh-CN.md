@@ -54,7 +54,7 @@
 - [How to Optimize for Google AI Overviews 2026](https://becomingseo.com/insights/aeo-geo/optimize-for-google-ai-overviews/) - 2026 年 Google AI 概述优化完整指南。
 - [Why AI Assistants Pass Over HVAC Contractors](https://pickedbyagents.com/reports/why-ai-passes-hvac-contractors) - 数据研究：AI 助手在推荐本地暖通（HVAC）服务商时淘汰候选商家的理由，附覆盖 2,383 个城市推荐结果与理由的[开放数据集](https://github.com/gregm711/ai-assistant-hvac-picks)。
 - [geo-course](https://github.com/geoxuexi/geo-course) - 免费的 7 天中文 GEO 入门课，附每日动手清单和模板。
-- [GEO 中文术语词典（GEO学习网）](https://geoxuexi.net/glossary/) - 用简短释义解释 GEO 术语，并附出处。
+- [GEO 中文术语词典（GEO学习网）](https://geoxuexi.cn/glossary/) - 用简短释义解释 GEO 术语，并附出处。
 
 ### 视频教程
 
@@ -484,7 +484,7 @@ AI 品牌提及是 AI 生成响应中对品牌的引用。LLM 在 **26-39%** 的
 
 核心发现：Reddit、YouTube 和 Facebook 出现在 **68%+** 的 AI Mode 带额外链接的结果中。Quora 是 Google AI Overviews 中被引用最多的网站，Reddit 排第二。ChatGPT 链接中 **50%** 指向商业/服务网站。Google 域名级别的强排名与 AI 引用频率高度相关。LLM 常从同一受信域名引用不同页面。商业/交易类查询触发的响应长度是信息类查询的 **约 2 倍**。
 
-- [每周 AI 引用数据（GEO学习网）](https://geoxuexi.net/data/) - 每周公开国内 AI 搜索引用了哪些网站。
+- [每周 AI 引用数据（GEO学习网）](https://geoxuexi.cn/data/) - 每周公开国内 AI 搜索引用了哪些网站。
 
 ### AI 推荐流量（按平台）
 

@@ -258,10 +258,10 @@ add("xinyuancang","Xinyuancang","信源仓","https://xinyuancang.com/","China","
 "Chinese platform for buying media placements based on sources actually cited by AI, with citation tracking after publication.",
 "依据 AI 实际引用的信源采购媒体发稿，并在发布后追踪引用的中文平台。")
 
-add("geoxuexi","GEOxuexi","GEO学习网","https://geoxuexi.net/","China","Open Source & Learning",P,
+add("geoxuexi","GEOxuexi","GEO学习网","https://geoxuexi.cn/","China","Open Source & Learning",P,
 "7-day starter course and weekly AI citation rankings are free; intermediate course listed at a ¥99 presale price.",
 "7 天入门课程和每周 AI 引用榜免费；中级课程标示预售价 ¥99。",
-"https://geoxuexi.net/courses/",Z,None,"No customer case study found. The site publishes measurements of its own visibility, which are not counted as a customer case.","未见客户案例。网站公开自身可见度的测量数据，不计入客户案例。",
+"https://geoxuexi.cn/courses/",Z,None,"No customer case study found. The site publishes measurements of its own visibility, which are not counted as a customer case.","未见客户案例。网站公开自身可见度的测量数据，不计入客户案例。",
 "Free Chinese GEO learning hub with courses, tools, and weekly AI citation rankings.",
 "免费中文 GEO 学习网站，提供课程、工具和每周 AI 引用榜。")
 

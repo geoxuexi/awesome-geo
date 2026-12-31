@@ -4,7 +4,7 @@
 
 A bilingual directory of tools and agencies for Generative Engine Optimization (GEO), also known as Answer Engine Optimization (AEO) or AI search optimization.
 
-**Checked on 2026-12-28 (Singapore time, UTC+8).** 29 entries: 13 with named public GEO case studies, 7 with anonymous cases only, and 13 with public pricing. The companion dataset is [data/geo-directory.json](data/geo-directory.json), prepared for the GEO tools and agencies directory on [GEOxuexi](https://geoxuexi.net/).
+**Checked on 2026-12-28 (Singapore time, UTC+8).** 29 entries: 13 with named public GEO case studies, 7 with anonymous cases only, and 13 with public pricing. The companion dataset is [data/geo-directory.json](data/geo-directory.json), prepared for the GEO tools and agencies directory on [GEOxuexi](https://geoxuexi.cn/).
 
 ## Contents
 
@@ -96,7 +96,7 @@ Entries in this section come from vendor materials previously collected by the m
 
 | Name | Description | Pricing transparency | Case studies | Public complaints / reviews | Checked |
 |---|---|---|---|---|---|
-| [GEOxuexi](https://geoxuexi.net/) | Free Chinese GEO learning hub with courses, tools, and weekly AI citation rankings. | **Public**: 7-day starter course and weekly AI citation rankings are free; intermediate course listed at a ¥99 presale price. [Source](https://geoxuexi.net/courses/) | **No Public Cases**: No customer case study found. The site publishes measurements of its own visibility, which are not counted as a customer case. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
+| [GEOxuexi](https://geoxuexi.cn/) | Free Chinese GEO learning hub with courses, tools, and weekly AI citation rankings. | **Public**: 7-day starter course and weekly AI citation rankings are free; intermediate course listed at a ¥99 presale price. [Source](https://geoxuexi.cn/courses/) | **No Public Cases**: No customer case study found. The site publishes measurements of its own visibility, which are not counted as a customer case. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 
 ## GEO Buyer Due-Diligence Checklist
 
@@ -132,7 +132,7 @@ Entries in this section come from vendor materials previously collected by the m
 
 ## AI Citation Data
 
-The [GEOxuexi AI citation rankings](https://geoxuexi.net/data/) test a fixed set of GEO-related questions weekly across several Chinese AI platforms and report which websites are cited. The latest edition is [2026-12-21](https://geoxuexi.net/data/2026-12-21/). Those data describe cited content sources, and some competing sites are anonymized on the public page, so this directory does not derive a citation ranking for individual vendors from them. Yuanbao data measures search retrieval and is reported separately from answer-level citations for the other engines.
+The [GEOxuexi AI citation rankings](https://geoxuexi.cn/data/) test a fixed set of GEO-related questions weekly across several Chinese AI platforms and report which websites are cited. The latest edition is [2026-12-21](https://geoxuexi.cn/data/2026-12-21/). Those data describe cited content sources, and some competing sites are anonymized on the public page, so this directory does not derive a citation ranking for individual vendors from them. Yuanbao data measures search retrieval and is reported separately from answer-level citations for the other engines.
 
 ## Corrections & Appeals
 

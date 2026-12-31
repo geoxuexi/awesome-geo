@@ -26,4 +26,4 @@ This package focuses on buyer due diligence: dated checks of official pricing, n
 
 - This directory is published in [geoxuexi/awesome-geo](https://github.com/geoxuexi/awesome-geo), which remains a fork of luka2chat/awesome-geo.
 - New directory content is licensed under the [MIT License](../LICENSE). Archived upstream resources retain their [CC0 1.0 license](LICENSE-CC0-upstream).
-- Integrate data/geo-directory.json into geoxuexi.net separately; this package does not modify that website.
+- Integrate data/geo-directory.json into geoxuexi.cn separately; this package does not modify that website.
