@@ -1,6 +1,6 @@
 # Directory data / 目录数据
 
-`geo-directory.json` is a JSON array for the filterable directory on geoxuexi.cn. Snapshot date: 2026-12-28.
+`geo-directory.json` is a JSON array for the filterable directory on geoxuexi.cn. Snapshot date: 2027-01-01.
 
 | Field | Type | Meaning |
 |---|---|---|
@@ -23,6 +23,8 @@
 | verified_at | string | Check date, YYYY-MM-DD |
 | summary_en / summary_zh | string | Short descriptions |
 | live_check | object | Result of the official website availability check |
+
+Monthly changes: [2027-01 changelog](changelogs/geo-directory-2027-01.md).
 
 The original vendor workbook is not included in this repository.
 

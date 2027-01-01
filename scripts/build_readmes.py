@@ -99,29 +99,29 @@ def render(zh):
   w("# Awesome GEO：全球与中文 GEO 工具及服务商真实背调清单\n")
   w("[English](README.md) | **简体中文**\n")
   w("一份中英双语的生成式引擎优化（GEO，Generative Engine Optimization）工具与服务商清单。GEO 也常被称为 AEO（答案引擎优化）或 AI 搜索优化。\n")
-  w(f"**核查日期：2026-12-28（新加坡时间，UTC+8）。** 共 {total} 个条目：{named} 个有官网实名 GEO 案例，{anon} 个仅有匿名案例，{public} 个公开定价。配套数据见 [data/geo-directory.json](data/geo-directory.json)，可用于 [GEO学习网](https://geoxuexi.cn/) 的「GEO 工具与服务商真实背调目录」。\n")
+  w(f"**核查日期：2027-01-01（新加坡时间，UTC+8）。** 共 {total} 个条目：{named} 个有官网实名 GEO 案例，{anon} 个仅有匿名案例，{public} 个公开定价。配套数据见 [data/geo-directory.json](data/geo-directory.json)，可用于 [GEO学习网](https://geoxuexi.cn/) 的「GEO 工具与服务商真实背调目录」。\n")
   w("## 目录\n\n- [为什么 GEO 需要背调](#为什么-geo-需要背调)\n- [全球工具与服务商](#全球工具与服务商)\n- [中国及亚太工具与服务商](#中国及亚太工具与服务商)\n\n- [GEO 选型避坑清单](#geo-选型避坑清单)\n- [AI 引用数据](#ai-引用数据)\n- [更正与申诉](#更正与申诉)\n- [免责声明](#免责声明)\n")
   w("## 为什么 GEO 需要背调\n")
   w("AI 回答会随时间、平台和提问方式变化，买家很难只凭一张截图判断服务效果。本清单记录可以公开复查的事实，帮助买家在签约前提出具体问题。\n")
   w("- **定价透明度：** 「公开」表示官网公开了免费服务或具体价格；「需询价」表示所查官网页面未核实到具体 GEO 价格。部分厂商可能通过其他渠道报价。")
   w("- **案例：** 「官网实名案例」表示官网公开页面描述了具名客户的 GEO 相关项目；「仅匿名案例」表示案例未公开客户名称；「未见公开案例」表示本次所查页面未发现可核实的 GEO 案例。客户 Logo 墙、非 GEO 业务客户和示例报告不计入实名 GEO 案例。")
   w("- **证据边界：** 官网发布的案例仍属于厂商自述。本清单核实的是案例页面存在及其公开内容，没有独立审计案例中的效果数据。厂商销售资料中的非公开报价和客户信息不在此发布。")
-  w("- **公开舆情：** 对中国及亚太条目检索黑猫投诉和一般公开投诉信息；对全球条目检索 Trustpilot、G2、Clutch 等评价。未检索到记录不等于不存在投诉。大型公司的评价可能涉及其整体业务，而不只是 GEO 产品。")
-  w("- **访问情况：** 除特别说明外，所列官网在核查日可访问。吸晶智能未定位到官网；Otterly.AI 和 Go Fish Digital 通过网页读取服务核实。详细访问记录见 JSON 数据。")
+  w("- **公开舆情：** 对中国及亚太条目检索黑猫投诉和一般公开投诉信息；对全球条目检索 Trustpilot、G2、Clutch 等评价。未检索到记录不等于不存在投诉。公开舆情保留原核查日期，2027-01-01 未重新核查公开舆情。大型公司的评价可能涉及其整体业务，而不只是 GEO 产品。")
+  w("- **访问情况：** 除特别说明外，所列官网在核查日可访问。吸晶智能未定位到官网；Otterly.AI、iPullRank、Go Fish Digital 和一网推通过网页读取服务核实。详细访问记录见 JSON 数据。")
   w("- **排序：** 本清单是目录，不是效果排名，目前没有付费排名。\n")
  else:
   w("# Awesome GEO: Global and Chinese GEO Tools & Agencies\n")
   w("**English** | [简体中文](README.zh-CN.md)\n")
   w("A bilingual directory of tools and agencies for Generative Engine Optimization (GEO), also known as Answer Engine Optimization (AEO) or AI search optimization.\n")
-  w(f"**Checked on 2026-12-28 (Singapore time, UTC+8).** {total} entries: {named} with named public GEO case studies, {anon} with anonymous cases only, and {public} with public pricing. The companion dataset is [data/geo-directory.json](data/geo-directory.json), prepared for the GEO tools and agencies directory on [GEOxuexi](https://geoxuexi.cn/).\n")
+  w(f"**Checked on 2027-01-01 (Singapore time, UTC+8).** {total} entries: {named} with named public GEO case studies, {anon} with anonymous cases only, and {public} with public pricing. The companion dataset is [data/geo-directory.json](data/geo-directory.json), prepared for the GEO tools and agencies directory on [GEOxuexi](https://geoxuexi.cn/).\n")
   w("## Contents\n\n- [Why Due Diligence Matters in GEO](#why-due-diligence-matters-in-geo)\n- [Global Tools & Agencies](#global-tools--agencies)\n- [China & APAC Tools & Agencies](#china--apac-tools--agencies)\n\n- [GEO Buyer Due-Diligence Checklist](#geo-buyer-due-diligence-checklist)\n- [AI Citation Data](#ai-citation-data)\n- [Corrections & Appeals](#corrections--appeals)\n- [Disclaimer](#disclaimer)\n")
   w("## Why Due Diligence Matters in GEO\n")
   w("AI answers change over time and vary by platform and prompt, so a single screenshot tells a buyer very little. This list records publicly checkable facts to help buyers ask specific questions before signing a contract.\n")
   w("- **Pricing transparency:** **Public** means the official website publishes a free offering or a specific price. **Contact Only** means no specific GEO price was verified on the official pages checked; a vendor may quote prices through other channels.")
   w("- **Case studies:** **Named Public Cases** means an official public page describes GEO-related work for a named customer. **Anonymous Cases Only** means the cases do not name the customer. **No Public Cases** means no verifiable GEO case was found on the pages checked. Logo walls, non-GEO clients, and sample reports do not count as named GEO cases.")
   w("- **Limits of the evidence:** Case studies published by vendors remain vendor-reported. We verified that the cited pages exist and what they publicly describe; we did not independently audit the reported results. Non-public quotes and customer information from vendor sales materials are not republished here.")
-  w("- **Public feedback:** For China and APAC entries we searched Heimao (黑猫投诉) and general public complaint sources. For global entries we searched Trustpilot, G2, Clutch, and other review sources. Finding no record does not mean no complaint exists. Reviews of larger companies may concern the whole business rather than its GEO product.")
-  w("- **Availability:** Unless noted, official websites were accessible on the check date. No official website was located for Xijing Intelligence; Otterly.AI and Go Fish Digital were verified through a web reader. Details are recorded in the JSON data.")
+  w("- **Public feedback:** For China and APAC entries we searched Heimao (黑猫投诉) and general public complaint sources. For global entries we searched Trustpilot, G2, Clutch, and other review sources. Finding no record does not mean no complaint exists. Public-feedback records retain their original check dates; public feedback was not rechecked on 2027-01-01. Reviews of larger companies may concern the whole business rather than its GEO product.")
+  w("- **Availability:** Unless noted, official websites were accessible on the check date. No official website was located for Xijing Intelligence; Otterly.AI, iPullRank, Go Fish Digital, and Yiwangtui were verified through a web reader. Details are recorded in the JSON data.")
   w("- **Ordering:** This is a directory, not a performance ranking. There are currently no paid placements.\n")
 
  sections=[
@@ -131,8 +131,8 @@ def render(zh):
   rows=[e for e in E if group(e)==g]
   w(f"## {cn if zh else en}\n")
   if g=="cn":
-   w("本节条目来自维护方此前收集的厂商资料，并已于 2026-12-28 对照公开网页复核。标注为厂商资料自述的内容未经独立核实。Topify AI 总部位于美国，因服务出海品牌而列于本节。\n" if zh else
-     "Entries in this section come from vendor materials previously collected by the maintainer and were rechecked against public web pages on 2026-12-28. Statements attributed to vendor materials are self-reported. Topify AI is based in the United States and is listed here because it serves brands expanding from China into international markets.\n")
+   w("本节条目来自维护方此前收集的厂商资料，并已于 2027-01-01 对照公开网页复核官网、定价和案例。标注为厂商资料自述的内容未经独立核实。Topify AI 总部位于美国，因服务出海品牌而列于本节。\n" if zh else
+     "Entries in this section come from vendor materials previously collected by the maintainer and had their official websites, pricing, and cases rechecked against public web pages on 2027-01-01. Statements attributed to vendor materials are self-reported. Topify AI is based in the United States and is listed here because it serves brands expanding from China into international markets.\n")
   for cat,catzh in CATS:
    sub=[e for e in rows if e["category"]==cat]
    if sub:

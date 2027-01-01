@@ -19,7 +19,7 @@
     "complaint_sources": [
       "https://piperocket.digital/review/profound-reviews/"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "AI marketing platform for tracking brand visibility in answer engines and running marketing agents.",
     "summary_zh": "监测品牌在 AI 问答引擎中的可见度，并运行营销智能体的平台。",
     "live_check": {
@@ -50,7 +50,7 @@
     "complaint_sources": [
       "https://www.trustpilot.com/review/peec.ai"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Tracks how AI assistants describe, mention, and recommend brands.",
     "summary_zh": "追踪 AI 助手如何描述、提及和推荐品牌。",
     "live_check": {
@@ -81,15 +81,15 @@
     "complaint_sources": [
       "https://www.g2.com/products/otterlyai/reviews"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Monitors brand mentions, citations, and sentiment across AI search engines.",
     "summary_zh": "监测品牌在多个 AI 搜索引擎中的提及、引用和情感倾向。",
     "live_check": {
       "status": "accessible",
       "http_status": null,
       "checked_url": "https://otterly.ai/",
-      "note_en": "Content retrieved through a web reader; direct requests from the checking environment failed or returned an empty response.",
-      "note_zh": "通过网页读取服务获取到内容；核查环境直接请求失败或返回空内容。"
+      "note_en": "Content retrieved through a web reader; direct request returned HTTP 202.",
+      "note_zh": "通过网页读取服务获取到内容；直接请求返回 HTTP 202。"
     }
   },
   {
@@ -113,7 +113,7 @@
       "https://www.g2.com/products/athenahq/reviews",
       "https://ai.g2.com/product/athenahq"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Measures AI search visibility and recommends content and actions to improve it.",
     "summary_zh": "衡量 AI 搜索可见度，并提供内容和行动优化建议。",
     "live_check": {
@@ -144,7 +144,7 @@
     "complaint_sources": [
       "https://piperocket.digital/review/scrunch-ai-reviews/"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Monitors brand presence in AI search and optimizes content delivery to AI agents.",
     "summary_zh": "监测品牌在 AI 搜索中的表现，并优化向 AI 智能体提供的内容。",
     "live_check": {
@@ -176,7 +176,7 @@
       "https://www.g2.com/products/goodie/reviews",
       "https://lovedby.ai/blog/goodie-ai-review/"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Answer engine optimization platform combining visibility tracking, competitor analysis, and content recommendations.",
     "summary_zh": "集可见度监测、竞品分析和内容优化建议于一体的答案引擎优化平台。",
     "live_check": {
@@ -208,7 +208,7 @@
       "https://www.g2.com/products/brandlight-ai/features",
       "https://www.g2.com/sellers/brandlight"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Enterprise AI visibility platform for measuring and optimizing brand presence.",
     "summary_zh": "面向企业的 AI 可见度平台，用于衡量和优化品牌表现。",
     "live_check": {
@@ -239,7 +239,7 @@
     "complaint_sources": [
       "https://uk.trustpilot.com/review/writesonic.com"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "AI search visibility platform for tracking mentions and prioritizing GEO fixes.",
     "summary_zh": "追踪 AI 搜索提及并给出 GEO 优化优先级的平台。",
     "live_check": {
@@ -270,7 +270,7 @@
     "complaint_sources": [
       "https://nz.trustpilot.com/review/semrush.com"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Tracks brand mentions in ChatGPT, Google AI, and other AI platforms within the Semrush suite.",
     "summary_zh": "在 Semrush 套件中追踪品牌于 ChatGPT、Google AI 等平台的提及情况。",
     "live_check": {
@@ -301,7 +301,7 @@
     "complaint_sources": [
       "https://www.trustpilot.com/review/ahrefs.com"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Studies brand visibility across AI tools using an AI visibility index and custom prompts.",
     "summary_zh": "通过 AI 可见度指数和自定义问题，分析品牌在 AI 工具中的表现。",
     "live_check": {
@@ -333,7 +333,7 @@
       "https://www.miraa.io/blog/first-page-sage-review",
       "https://reviews.birdeye.com/first-page-sage-167461027346684"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "SEO, GEO, and AEO agency focused on lead generation and thought leadership.",
     "summary_zh": "专注获客与行业影响力建设的 SEO、GEO 和 AEO 服务机构。",
     "live_check": {
@@ -365,15 +365,15 @@
       "https://clutch.co/profile/ipullrank",
       "https://ipullrank.com/ipr-careers-psa"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Enterprise and mid-market AI search agency offering GEO and relevance engineering.",
     "summary_zh": "面向大型和中型企业提供 GEO 及相关搜索优化服务的机构。",
     "live_check": {
       "status": "accessible",
-      "http_status": 200,
+      "http_status": null,
       "checked_url": "https://ipullrank.com/",
-      "note_en": "Official page returned HTTP 200.",
-      "note_zh": "官网页面返回 HTTP 200。"
+      "note_en": "Content retrieved through a web reader; direct request returned HTTP 403.",
+      "note_zh": "通过网页读取服务获取到内容；直接请求返回 HTTP 403。"
     }
   },
   {
@@ -396,7 +396,7 @@
     "complaint_sources": [
       "https://clutch.co/profile/go-fish-digital"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Digital marketing agency offering GEO, SEO, digital PR, and paid media.",
     "summary_zh": "提供 GEO、SEO、数字公关和付费媒体服务的数字营销机构。",
     "live_check": {
@@ -425,7 +425,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "GEO assistant and content distribution tools for domestic and overseas AI platforms.",
     "summary_zh": "面向国内和海外 AI 平台的 GEO 智能助手及内容分发工具。",
     "live_check": {
@@ -454,7 +454,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "GEO operations platform covering intent analysis, content generation, distribution, and measurement.",
     "summary_zh": "覆盖意图分析、内容生成、信源投放和效果验证的 GEO 运营平台。",
     "live_check": {
@@ -483,15 +483,15 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "GEO optimization and managed services for Chinese AI platforms.",
     "summary_zh": "面向国内 AI 平台的 GEO 优化与代运营服务。",
     "live_check": {
       "status": "accessible",
-      "http_status": 200,
+      "http_status": null,
       "checked_url": "https://ai.yiwangtui.com/",
-      "note_en": "Official page returned HTTP 200.",
-      "note_zh": "官网页面返回 HTTP 200。"
+      "note_en": "Content retrieved through a web reader; direct request failed (curl error 35).",
+      "note_zh": "通过网页读取服务获取到内容；直接请求出现网络错误（curl 35）。"
     }
   },
   {
@@ -512,7 +512,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Domestic and overseas GEO products under the Zhaixing Soujian brand.",
     "summary_zh": "以「摘星搜荐」为品牌的国内及海外 GEO 产品。",
     "live_check": {
@@ -530,10 +530,10 @@
     "url": "https://www.juluai.cn/",
     "region": "China",
     "category": "Agency",
-    "pricing_transparent": "Contact Only",
-    "pricing_note": "The homepage links to a pricing page, but that page could not be retrieved; no current public price was verified.",
-    "pricing_note_zh": "首页设有定价页链接，但本次未能读取该页，未核实到当前公开价格。",
-    "pricing_url": "https://www.juluai.cn/",
+    "pricing_transparent": "Public",
+    "pricing_note": "International GEO Business: ¥29,800 for 6 months; PLUS: ¥49,800 for 12 months; Custom: price on request. Domestic GEO services are offered on a quarterly basis through consultation.",
+    "pricing_note_zh": "国际 GEO Business 版 6 个月 ¥29,800；PLUS 版 12 个月 ¥49,800；定制版面议。国内 GEO 服务按季度提供，需咨询。",
+    "pricing_url": "https://www.juluai.cn/pricing.html",
     "case_study_status": "Anonymous Cases Only",
     "case_study_url": "https://www.juluai.cn/",
     "case_study_note": "Homepage cases describe unnamed exporters and B2B businesses.",
@@ -541,7 +541,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "AI search marketing and GEO services for Chinese and international markets.",
     "summary_zh": "面向国内和国际市场的 AI 搜索营销与 GEO 服务。",
     "live_check": {
@@ -572,7 +572,7 @@
     "complaint_sources": [
       "https://tousu.sina.com.cn/complaint/view/17377060537"
     ],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Managed GEO service for brands seeking recommendations and conversions from Chinese AI assistants.",
     "summary_zh": "帮助品牌在国内 AI 助手中获得推荐并促进转化的 GEO 托管服务。",
     "live_check": {
@@ -601,15 +601,15 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Managed GEO services. Vendor materials describe domestic and overseas coverage, including Xiaohongshu.",
     "summary_zh": "GEO 全托管服务。厂商资料自述覆盖国内和海外平台，包括小红书。",
     "live_check": {
       "status": "not_located",
       "http_status": null,
       "checked_url": null,
-      "note_en": "No official website located on 2026-12-28.",
-      "note_zh": "2026-12-28 未定位到官网。"
+      "note_en": "No official website located on 2027-01-01.",
+      "note_zh": "2027-01-01 未定位到官网。"
     }
   },
   {
@@ -630,7 +630,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "GEO monitoring and optimization service, with a focus on industrial and B2B businesses.",
     "summary_zh": "侧重产业和 B2B 企业的 GEO 监测与优化服务。",
     "live_check": {
@@ -652,22 +652,22 @@
     "pricing_note": "Prepaid credits from ¥29.90 (299 credits); base rate ¥1 = 10 credits.",
     "pricing_note_zh": "预充值最低档 ¥29.90（299 算力点）；基础换算为 1 元 = 10 算力点。",
     "pricing_url": "https://www.wordtrace.cn/zh/pricing",
-    "case_study_status": "No Public Cases",
-    "case_study_url": null,
-    "case_study_note": "No GEO customer case study found on the official public pages checked.",
-    "case_study_note_zh": "所查官网公开页面未见 GEO 客户案例。",
+    "case_study_status": "Anonymous Cases Only",
+    "case_study_url": "https://www.wordtrace.cn/zh/solutions#stories",
+    "case_study_note": "Customer stories describe GEO work in smart agriculture, home renovation, and health with masked customer names.",
+    "case_study_note_zh": "客户故事描述智慧农业、装修装饰和大健康行业的 GEO 案例，客户名称经过遮盖。",
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "GEO platform for question research, content generation, distribution, and visibility monitoring.",
     "summary_zh": "提供问题挖掘、内容生成、投放和可见度监测的 GEO 平台。",
     "live_check": {
       "status": "accessible",
       "http_status": 200,
       "checked_url": "https://www.wordtrace.cn/zh",
-      "note_en": "The www address returned HTTP 200; the bare domain failed a TLS connection during this check.",
-      "note_zh": "www 地址返回 HTTP 200；本次核查时不带 www 的域名 TLS 连接失败。"
+      "note_en": "Official page returned HTTP 200.",
+      "note_zh": "官网页面返回 HTTP 200。"
     }
   },
   {
@@ -688,7 +688,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Digital marketing agency in Yangzhou that also offers GEO services.",
     "summary_zh": "扬州的数字营销服务商，业务中包含 GEO 服务。",
     "live_check": {
@@ -717,7 +717,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Intellectual property services group. Vendor materials list GEO as an ancillary marketing service; the homepage checked did not mention GEO.",
     "summary_zh": "知识产权服务集团。厂商资料将 GEO 列为配套营销服务；本次所查官网首页未提及 GEO。",
     "live_check": {
@@ -746,7 +746,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "GEO and AI agent system combining content, distribution, and monitoring.",
     "summary_zh": "结合内容、分发与监测的 GEO 及 AI 智能体系统。",
     "live_check": {
@@ -775,7 +775,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "AI search visibility platform for tracking mentions, citations, and competitors.",
     "summary_zh": "追踪 AI 搜索提及、引用和竞品的 AI 搜索可见度平台。",
     "live_check": {
@@ -804,7 +804,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "GEO agency for regulated financial institutions, including brokers, wealth management, insurance, Web3, and payments.",
     "summary_zh": "面向受监管金融机构的 GEO 服务机构，服务范围包括券商、财富管理、保险、Web3 和支付。",
     "live_check": {
@@ -823,8 +823,8 @@
     "region": "China",
     "category": "Citation & Media",
     "pricing_transparent": "Public",
-    "pricing_note": "Free registration and beta-period testing, writing, and tracking; no subscription. Publishing is charged per article at 1 credit = ¥1; no single starting publishing price was verified.",
-    "pricing_note_zh": "免费注册，内测期自测、写稿和追踪免费；不收订阅费。发稿按篇扣点，1 点 = ¥1；本次未核实到统一的发稿起价。",
+    "pricing_note": "No monthly or subscription fees; 1 credit = ¥1. First brand check, price lookup, and site selection are free; repeat checks cost 12 credits and AI monitoring costs 49 credits per round. The first 3 AI writing versions are free, then 8 credits per version. Publishing is charged at reference prices. Day-7 recheck and weekly reports are free; day-14 and day-28 rechecks cost 10 credits each.",
+    "pricing_note_zh": "无月费、无订阅费，1 点 = 1 元。首次品牌检测、查价和选站免费；再次检测 12 点，AI 监测每轮 49 点。AI 写稿前 3 版免费，之后每版 8 点；发稿按参考价扣点。第 7 天复测和效果周报免费，第 14、28 天复测各 10 点。",
     "pricing_url": "https://xinyuancang.com/",
     "case_study_status": "No Public Cases",
     "case_study_url": null,
@@ -833,7 +833,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Chinese platform for buying media placements based on sources actually cited by AI, with citation tracking after publication.",
     "summary_zh": "依据 AI 实际引用的信源采购媒体发稿，并在发布后追踪引用的中文平台。",
     "live_check": {
@@ -852,8 +852,8 @@
     "region": "China",
     "category": "Open Source & Learning",
     "pricing_transparent": "Public",
-    "pricing_note": "7-day starter course and weekly AI citation rankings are free; intermediate course listed at a ¥99 presale price.",
-    "pricing_note_zh": "7 天入门课程和每周 AI 引用榜免费；中级课程标示预售价 ¥99。",
+    "pricing_note": "7-day starter course and weekly AI citation rankings are free; intermediate course is ¥99; each industry series is ¥199, or ¥599 for all series.",
+    "pricing_note_zh": "7 天入门课程和每周 AI 引用榜免费；中级课程 ¥99；行业实战课每个系列 ¥199，全系列通票 ¥599。",
     "pricing_url": "https://geoxuexi.cn/courses/",
     "case_study_status": "No Public Cases",
     "case_study_url": null,
@@ -862,7 +862,7 @@
     "complaint_check_status": "2026-12-28 黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
     "complaint_check_status_en": "2026-12-28 No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",
     "complaint_sources": [],
-    "verified_at": "2026-12-28",
+    "verified_at": "2027-01-01",
     "summary_en": "Free Chinese GEO learning hub with courses, tools, and weekly AI citation rankings.",
     "summary_zh": "免费中文 GEO 学习网站，提供课程、工具和每周 AI 引用榜。",
     "live_check": {
