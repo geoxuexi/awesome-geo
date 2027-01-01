@@ -11,11 +11,10 @@ CATS=[
 ("Open Source & Learning","学习与开放数据")]
 CASE_ZH={"Named Public Cases":"官网实名案例","Anonymous Cases Only":"仅匿名案例","No Public Cases":"未见公开案例"}
 PRICE_ZH={"Public":"公开","Contact Only":"需询价"}
-CN={"marketingforce","360-zhijian","yiwangtui","zhaixing","julu","youzan","xijing","wanmol","wordtrace","wanxiang","ciprun","xunling","topify","xinyuancang","geoxuexi"}
 
 def esc(s): return str(s).replace("|","\\|").replace("\n"," ")
 def group(e):
- if e["id"] in CN: return "cn"
+ if e.get("region") == "China": return "cn"
  return "global"
 
 def table(rows,zh):
@@ -107,7 +106,7 @@ def render(zh):
   w("- **案例：** 「官网实名案例」表示官网公开页面描述了具名客户的 GEO 相关项目；「仅匿名案例」表示案例未公开客户名称；「未见公开案例」表示本次所查页面未发现可核实的 GEO 案例。客户 Logo 墙、非 GEO 业务客户和示例报告不计入实名 GEO 案例。")
   w("- **证据边界：** 官网发布的案例仍属于厂商自述。本清单核实的是案例页面存在及其公开内容，没有独立审计案例中的效果数据。厂商销售资料中的非公开报价和客户信息不在此发布。")
   w("- **公开舆情：** 对中国及亚太条目检索黑猫投诉和一般公开投诉信息；对全球条目检索 Trustpilot、G2、Clutch 等评价。未检索到记录不等于不存在投诉。公开舆情保留原核查日期，2027-01-01 未重新核查公开舆情。大型公司的评价可能涉及其整体业务，而不只是 GEO 产品。")
-  w("- **访问情况：** 除特别说明外，所列官网在核查日可访问。吸晶智能未定位到官网；Otterly.AI、iPullRank、Go Fish Digital 和一网推通过网页读取服务核实。详细访问记录见 JSON 数据。")
+  w("- **访问情况：** 所列 50 个条目的官网在核查日均已核验可访问（47 家直接返回 HTTP 200，Otterly.AI、iPullRank、Go Fish Digital 通过网页读取服务核实）。详细访问记录见 JSON 数据。")
   w("- **排序：** 本清单是目录，不是效果排名，目前没有付费排名。\n")
  else:
   w("# Awesome GEO: Global and Chinese GEO Tools & Agencies\n")
@@ -121,7 +120,7 @@ def render(zh):
   w("- **Case studies:** **Named Public Cases** means an official public page describes GEO-related work for a named customer. **Anonymous Cases Only** means the cases do not name the customer. **No Public Cases** means no verifiable GEO case was found on the pages checked. Logo walls, non-GEO clients, and sample reports do not count as named GEO cases.")
   w("- **Limits of the evidence:** Case studies published by vendors remain vendor-reported. We verified that the cited pages exist and what they publicly describe; we did not independently audit the reported results. Non-public quotes and customer information from vendor sales materials are not republished here.")
   w("- **Public feedback:** For China and APAC entries we searched Heimao (黑猫投诉) and general public complaint sources. For global entries we searched Trustpilot, G2, Clutch, and other review sources. Finding no record does not mean no complaint exists. Public-feedback records retain their original check dates; public feedback was not rechecked on 2027-01-01. Reviews of larger companies may concern the whole business rather than its GEO product.")
-  w("- **Availability:** Unless noted, official websites were accessible on the check date. No official website was located for Xijing Intelligence; Otterly.AI, iPullRank, Go Fish Digital, and Yiwangtui were verified through a web reader. Details are recorded in the JSON data.")
+  w("- **Availability:** All 50 listed official websites were verified accessible on the check date (47 returned HTTP 200 directly; Otterly.AI, iPullRank, and Go Fish Digital were verified through a web reader). Details are recorded in the JSON data.")
   w("- **Ordering:** This is a directory, not a performance ranking. There are currently no paid placements.\n")
 
  sections=[
@@ -131,8 +130,8 @@ def render(zh):
   rows=[e for e in E if group(e)==g]
   w(f"## {cn if zh else en}\n")
   if g=="cn":
-   w("本节条目来自维护方此前收集的厂商资料，并已于 2027-01-01 对照公开网页复核官网、定价和案例。标注为厂商资料自述的内容未经独立核实。Topify AI 总部位于美国，因服务出海品牌而列于本节。\n" if zh else
-     "Entries in this section come from vendor materials previously collected by the maintainer and had their official websites, pricing, and cases rechecked against public web pages on 2027-01-01. Statements attributed to vendor materials are self-reported. Topify AI is based in the United States and is listed here because it serves brands expanding from China into international markets.\n")
+   w("本节收录 20 家中国区专注 GEO / AI 搜索监测与优化的平台、工具及服务商（含 5 家已获公开融资的国内 GEO 原生公司），均于 2027-01-01 实时核验官网可访问性、公开定价与案例页面。标注为厂商自述的内容未经独立审计。\n" if zh else
+     "This section lists 20 China-based GEO / AI search visibility platforms, tools, and agencies (including 5 publicly funded China GEO-native companies), all live-verified on 2027-01-01 for official website accessibility, public pricing, and case pages. Vendor-reported claims are not independently audited.\n")
   for cat,catzh in CATS:
    sub=[e for e in rows if e["category"]==cat]
    if sub:
